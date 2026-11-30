@@ -6,7 +6,10 @@ Windows masaüstünde CPU ve RAM kullanımını gösteren küçük, sürekli üs
 
 - CPU ve RAM kullanım yüzdesi ile kullanılan/toplam bellek
 - Her saniye otomatik yenileme
-- 300 × 150 piksel, çerçevesiz ve sürekli üstte pencere
+- 300 piksel genişliğinde, içeriğe göre boylanan, çerçevesiz ve sürekli üstte pencere
+- CPU ve RAM için son 60 saniyenin grafiği
+- **En çok CPU kullanan işlemler** paneli elle açılabilir ve belirgin bir CPU sıçramasında kendiliğinden açılır
+- **Görünüm** menüsünden isteğe bağlı sistem diski etkinliği, ağ hızı ve boş disk alanı
 - Üst bölümden sürükleyerek taşıma ve `X` ile kapatma
 - Tek dosyalı Windows EXE
 
